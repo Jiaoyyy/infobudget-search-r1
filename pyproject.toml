@@ -1,0 +1,16 @@
+[project]
+name = "infobudget-search-r1"
+version = "0.1.0"
+description = "Cost- and Information-Gain-Aware Multi-Turn Search Agentic RL based on Search-R1"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.0.0",
+    "httpx>=0.28.1",
+    "matplotlib>=3.11.0",
+    "modelscope>=1.38.1",
+    "numpy>=2.5.1",
+    "python-dotenv>=1.2.2",
+    "pytrio==0.2.9",
+    "swanlab==0.10.4",
+    "tqdm>=4.68.3",
+]
